@@ -1,5 +1,5 @@
 # Scripting
-World Gen Tweaker uses a simple language for it's scripting. It's very easy to follow as it is interpreted line by line.
+World Gen Tweaker uses a simple language for it's scripting. It's very easy to follow as it is interpreted line by line. Tweaks use the extension `.wgt` and are in plaintext. They should be in the folder `config/worldgentweaker/tweaks/`. World Gen Tweaker will read every tweak file in the folder, and the folders in that folder.
 
 ## Starting a tweak
 You start a tweak by using the `tweak` keyword. the format goes like this:
