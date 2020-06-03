@@ -11,3 +11,24 @@ Once you have started a tweak, you can apply more tweaks using the `apply` keywo
 
 ## Finalizing a tweak
 Just make a line with the word `end`. That's it. World Gen Tweaker will execute the tweaks after it has finished reading every tweak file.
+
+## Misc
+You can make comments by starting a line with `//`. It's not possible to have mid-line comments because ~~I am lazy~~ technical reasons.
+
+## Example
+Here's an example with every type of tweak. You can make tweaks with just a few tweak types if you want.
+```
+// Here is an example tweak
+
+tweak biome minecraft:plains
+apply depth -0.3
+apply scale 0.6
+apply temperature 1.5
+apply downfall 0.4
+apply skycolor #1342ee
+apply watercolor #3498dd
+apply waterfogcolor #3498dd
+// Note: fog color only applies in the nether.
+apply fogcolor #ff0032
+end
+```
